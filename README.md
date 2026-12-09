@@ -14,6 +14,10 @@ An OpenClaw skill for collecting public trend signals, prioritizing topics, and 
 
 趋势信号用于辅助选题。当前仓库未附足以支持固定提前量或统一准确率的评估结果。
 
+## 免安装示例
+
+先看 [一条选题怎么被留下、发布并复盘](examples/editorial-workflow.md)。例子采用虚构素材与假定观察，展示流程，不代表真实覆盖或命中率。
+
 ## Quick Start
 
 ```bash
